@@ -47,13 +47,6 @@ Data analysis and visualisation notebooks with pandas, NumPy, Matplotlib and sea
 [03](https://github.com/RavanaYogan/PRODIGY_DS_03) ·
 [04](https://github.com/RavanaYogan/PRODIGY_DS_04)
 
-## Tech stack
-
-**AI and data:** Python, CrewAI, LLMs, OCR, pandas, NumPy, Matplotlib, seaborn, Jupyter
-
-**Backend and web:** FastAPI, TypeScript, Next.js, Docker
-
-**Desktop:** GNOME Shell (GJS), C# and WPF
 
 ## Coming soon
 
