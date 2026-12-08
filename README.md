@@ -34,7 +34,7 @@ notifications, clipboard history, a control centre and live pills for volume, br
 
 ### [Dokumentz](https://github.com/RavanaYogan/YOGAN-Toolz)
 
-A free, self-hosted PDF, image, video and audio toolkit with 47 tools, including OCR, PDF conversion,
+A free, self-hosted PDF, image, video and audio toolkit with 51 tools, including OCR, PDF conversion,
 compression and image upscaling. No uploads, no tracking.
 
 Live: [yogan-toolz.vercel.app](https://yogan-toolz.vercel.app)
