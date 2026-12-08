@@ -32,9 +32,9 @@ Website: [ravanayogan.github.io/notch-island](https://ravanayogan.github.io/notc
 The same Dynamic Island-style notch for Windows 10 and Windows 11, written in C# and WPF: media,
 notifications, clipboard history, a control centre and live pills for volume, brightness and charging.
 
-### [YOGAN-Toolz](https://github.com/RavanaYogan/YOGAN-Toolz)
+### [Dokumentz](https://github.com/RavanaYogan/YOGAN-Toolz)
 
-A free, self-hosted PDF, image and video toolkit with 41 offline tools, including OCR, PDF conversion,
+A free, self-hosted PDF, image, video and audio toolkit with 47 tools, including OCR, PDF conversion,
 compression and image upscaling. No uploads, no tracking.
 
 Live: [yogan-toolz.vercel.app](https://yogan-toolz.vercel.app)
