@@ -22,7 +22,7 @@ document AI, and open-source tools that people use every day on Linux and Window
 
 ### [YOGAN-Toolz](https://github.com/RavanaYogan/yogan-toolz) ![stars](https://img.shields.io/github/stars/RavanaYogan/yogan-toolz?style=social)
 
-A free, self-hosted PDF, image, video and audio toolkit with 51 tools, including OCR, PDF conversion,
+A free, self-hosted PDF, image, video and audio toolkit with 63 tools, including OCR, PDF conversion,
 compression and image upscaling. No uploads, no tracking.
 
 Live: [yogan-toolz.vercel.app](https://yogan-toolz.vercel.app)
