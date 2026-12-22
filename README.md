@@ -77,3 +77,7 @@ Python · TypeScript · C# · CrewAI · Ollama · MCP · FastAPI · Next.js · W
 ## Coming soon
 
 More AI and ML projects are in progress. Star the repos you like or follow to get notified when they launch.
+
+## No scraping or AI training
+
+Please don't scrape this repository, mirror it onto directory or aggregator sites, or use its code, text or images to train AI models.
