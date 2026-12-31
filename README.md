@@ -29,7 +29,7 @@ Live: [yogan-toolz.vercel.app](https://yogan-toolz.vercel.app)
 
 ### [yogan-toolz-mcp](https://github.com/RavanaYogan/yogan-toolz-mcp) ![stars](https://img.shields.io/github/stars/RavanaYogan/yogan-toolz-mcp?style=social) [![PyPI](https://img.shields.io/pypi/v/yogan-toolz-mcp?style=flat-square)](https://pypi.org/project/yogan-toolz-mcp/)
 
-An MCP server with 50 local PDF, image, video and audio tools for any
+An MCP server with 60+ local PDF, image, video and audio tools for any
 MCP client. Install with `uvx yogan-toolz-mcp`; files never leave your machine.
 
 ### [Notch Island for Linux](https://github.com/RavanaYogan/notch-island) ![stars](https://img.shields.io/github/stars/RavanaYogan/notch-island?style=social)
